@@ -1,0 +1,7 @@
+{
+  "api_base_url": "https://clinicaltrials.gov/api/v2/studies",
+  "n_sites": 11939,
+  "n_trials": 2350,
+  "snapshot_date": "2026-12-04",
+  "statuses_filter": []
+}
